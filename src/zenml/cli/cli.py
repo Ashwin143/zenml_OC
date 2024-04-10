@@ -13,6 +13,7 @@
 #  permissions and limitations under the License.
 """Core CLI functionality."""
 
+import utils.session
 import os
 from typing import Any, Dict, List, Optional, Sequence, Tuple, Union
 
