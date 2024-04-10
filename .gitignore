@@ -101,7 +101,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv*
 env/
 venv/
@@ -169,7 +168,6 @@ zenml_examples/
 !.github/ISSUE_TEMPLATE/**
 
 # VS Code gunk
-.vscode/
 
 # pyenv local version file
 .python-version
@@ -198,3 +196,5 @@ mlstacks_reset.sh
 
 .local/
 # PLEASE KEEP THIS LINE AT THE EOF: never include here src/zenml/zen_server/dashboard, since it is affecting release flow
+config.bat
+node_modules
